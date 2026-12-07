@@ -1,9 +1,8 @@
-google.com, pub-2407314174904220, DIRECT, f08c47fec0942fa0
-
 # Header Bidding Agency 
 # support@hbagency.ai
 managerdomain=hbagency.it
 ownerdomain=crochetguide.uk
+inventorypartnerdomain=tappx.com
 headerbidding.agency, 45173, DIRECT
 hbagency.it, 45173, DIRECT
 google.com, pub-5849238611809526, RESELLER, f08c47fec0942fa0
@@ -975,7 +974,6 @@ amxrtb.com, 105199663, RESELLER
 visiblemeasures.com, 2009VM, RESELLER
 zetaglobal.net, 591, RESELLER
 tappx.com,44364,DIRECT,9f375a07da0318ec
-inventorypartnerdomain=tappx.com
 adyoulike.com,aff581a3f0249120ad65771d098baa5b,RESELLER
 pubmatic.com,158111,RESELLER,5d62403b186f2ace
 pubmatic.com,167377,RESELLER,5d62403b186f2ace
@@ -1035,4 +1033,7 @@ amxrtb.com, 105199329, RESELLER
 richaudience.com, 5wLa5vAlFn, RESELLER
 appnexus.com, 8233, RESELLER
 sharethrough.com, AXS5NfBr, RESELLER, d53b998a7bd4ecd2
+sharethrough.com, 4106, RESELLER, 060d053dcf45cbf3
 # End Header Bidding Agency 
+
+google.com, pub-2407314174904220, DIRECT, f08c47fec0942fa0
