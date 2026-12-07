@@ -519,7 +519,7 @@ pubmatic.com, 166974, RESELLER, 5d62403b186f2ace
 themediagrid.com, KCRT1N, RESELLER
 indexexchange.com, 194161, RESELLER, 50b1c356f2c5c8fc
 rubiconproject.com, 26584, RESELLER, 0bfd66d529a55807
-metup.it,Â 284, DIRECT
+metup.it,  284, DIRECT
 adform.com, 2664, RESELLER, 9f5210a2f0999e32
 triplelift.com, 13530, RESELLER, 6c33edb13117fd86
 indexexchange.com, 194161, RESELLER
