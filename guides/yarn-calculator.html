@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+ <meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Crochet Yarn Calculator: How Much Yarn Do You Need? | CrochetGuides</title>
+<meta name="description" content="Free crochet yarn calculator: estimate yards, metres and balls needed for blankets, hats, sweaters and more, adjusted for yarn weight with a safety margin.">
+<link rel="canonical" href="https://crochetguide.uk/guides/yarn-calculator">
+<meta name="robots" content="index, follow">
+<link rel="icon" href="/icon.svg" type="image/svg+xml">
+<link rel="icon" href="/icon-48.png" sizes="48x48" type="image/png">
+<link rel="icon" href="/icon-192.png" sizes="192x192" type="image/png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="shortcut icon" href="/favicon.ico">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="CrochetGuides">
+<meta property="og:title" content="Crochet Yarn Calculator: How Much Yarn Do You Need?">
+<meta property="og:description" content="Free crochet yarn calculator: estimate yards, metres and balls needed for blankets, hats, sweaters and more, adjusted for yarn weight with a safety margin.">
+<meta property="og:url" content="https://crochetguide.uk/guides/yarn-calculator">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Crochet Yarn Calculator: How Much Yarn Do You Need?",
+  "url": "https://crochetguide.uk/guides/yarn-calculator",
+  "applicationCategory": "UtilityApplication",
+  "operatingSystem": "Any",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "description": "Free crochet yarn calculator: estimate yards, metres and balls needed for blankets, hats, sweaters and more, adjusted for yarn weight with a safety margin.",
+  "publisher": {
+    "@type": "Organization",
+    "name": "CrochetGuides"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How accurate is this yarn calculator?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "It gives a planning estimate based on typical projects at average gauge, usually within ten to fifteen percent for plain-stitch projects. A specific pattern's stated yardage is always more accurate."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why does thinner yarn need more yards?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Thinner yarn makes smaller stitches, so more stitches and more length of yarn are needed to cover the same area."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Should I buy an extra ball of yarn?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "For blankets and garments, yes. Leftover yarn can become a matching accessory, while running short risks a visible dye-lot difference."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What if my yarn label only shows metres?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Multiply metres by 1.094 to get yards, or divide the calculator's metre total by the metres per ball on your label and round up."
+      }
+    }
+  ]
+}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500&family=Work+Sans:wght@400;500;600&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--wool:#EDE6D9;--wool-2:#E4DACB;--card:#FBF8F2;--ink:#2A241E;--ink-soft:#5A5148;--teal:#33586B;--teal-dark:#22404F;--mustard:#8C5E08;--berry:#A63B4A;--line:rgba(42,36,30,0.14);--radius:4px;--maxw:760px;}
+*{box-sizing:border-box;}
+body{margin:0;background:var(--wool);color:var(--ink);font-family:'Work Sans',sans-serif;font-size:17px;line-height:1.7;-webkit-font-smoothing:antialiased;}
+a{color:var(--teal-dark);}
+img{max-width:100%;display:block;}
+h1,h2,h3{font-family:'Fraunces',serif;font-weight:600;margin:0 0 14px;letter-spacing:-0.01em;}
+.wrap{max-width:var(--maxw);margin:0 auto;padding:0 24px;}
+header{padding:22px 0;border-bottom:1px solid var(--line);}
+header .wrap{max-width:1100px;display:flex;align-items:center;justify-content:space-between;}
+.logo{font-family:'Fraunces',serif;font-weight:700;font-size:20px;display:flex;align-items:center;gap:9px;text-decoration:none;color:var(--ink);}
+.logo svg{width:18px;height:18px;}
+.back{font-size:14px;font-weight:600;text-decoration:none;}
+.breadcrumb{font-family:'Space Mono',monospace;font-size:12px;color:var(--ink-soft);margin-top:20px;}
+.breadcrumb a{color:var(--ink-soft);text-decoration:none;}
+.breadcrumb a:hover{color:var(--teal-dark);}
+.breadcrumb .sep{margin:0 6px;opacity:0.5;}
+.eyebrow{font-family:'Space Mono',monospace;font-size:12px;letter-spacing:0.12em;text-transform:uppercase;color:var(--berry);}
+article{padding:16px 0 64px;}
+h1{font-size:clamp(1.7rem,4vw,2.4rem);line-height:1.15;margin-top:12px;}
+.dek{font-size:18px;color:var(--ink-soft);margin:16px 0 0;}
+.meta{font-family:'Space Mono',monospace;font-size:12px;color:var(--ink-soft);margin-top:18px;}
+h2{font-size:22px;margin-top:40px;}
+h3{font-size:18px;margin-top:28px;}
+p{margin:0 0 16px;}
+ul,ol{margin:0 0 16px;padding-left:22px;}
+li{margin-bottom:8px;}
+.hero-img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:var(--radius);margin:24px 0;}
+.callout{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:18px 20px;margin:24px 0;font-size:15.5px;}
+.callout strong{color:var(--berry);}
+table{width:100%;border-collapse:collapse;margin:20px 0;font-size:14.5px;}
+.table-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;}
+.table-scroll table{margin:20px 0;min-width:520px;}
+@media (max-width:560px){.table-scroll table{min-width:420px;}}
+th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);}
+th{font-family:'Space Mono',monospace;font-size:11px;text-transform:uppercase;letter-spacing:0.06em;color:var(--ink-soft);}
+.pick{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:20px;margin:20px 0;}
+.pick h3{margin-top:0;}
+.pick-cta{display:inline-flex;margin-top:10px;padding:12px 16px;border-radius:var(--radius);background:var(--teal-dark);color:var(--card)!important;text-decoration:none;font-size:13.5px;font-weight:600;}
+.faq h3{font-size:16.5px;}
+.related{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:22px;margin:40px 0 0;}
+.related h2{font-size:18px;margin:0 0 14px;}
+.related ul{margin:0;padding-left:0;list-style:none;}
+.related li{margin-bottom:10px;}
+.related a{text-decoration:none;font-weight:600;font-size:14.5px;}
+.related a:hover{text-decoration:underline;}
+.disclosure{font-size:13px;color:var(--ink-soft);border-top:1px solid var(--line);margin-top:40px;padding-top:20px;}
+footer{border-top:1px solid var(--line);padding:24px 0;font-size:13px;color:var(--ink-soft);}
+footer .wrap{max-width:1100px;}
+.print-btn{display:inline-flex;align-items:center;gap:6px;padding:9px 16px;border-radius:var(--radius);background:var(--card);border:1px solid var(--line);color:var(--ink);text-decoration:none;font-size:13.5px;font-weight:600;cursor:pointer;margin-top:12px;font-family:'Work Sans',sans-serif;}
+.print-btn:hover{border-color:var(--teal-dark);color:var(--teal-dark);}
+.pin-btn{display:inline-flex;align-items:center;gap:6px;padding:9px 16px;border-radius:var(--radius);background:var(--berry);color:var(--card)!important;text-decoration:none;font-size:13.5px;font-weight:600;margin-top:12px;margin-left:8px;font-family:'Work Sans',sans-serif;}
+.pin-btn:hover{background:#8a2f3d;}
+.btn-row{display:flex;flex-wrap:wrap;gap:0;}
+
+.jumpnav{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:16px 20px;margin:28px 0;font-size:14.5px;}
+.jumpnav strong{display:block;margin-bottom:8px;font-family:'Space Mono',monospace;font-size:12px;letter-spacing:0.08em;text-transform:uppercase;color:var(--berry);}
+.jumpnav ol{margin:0;padding-left:18px;columns:2;column-gap:24px;}
+.jumpnav li{margin-bottom:6px;break-inside:avoid;}
+.jumpnav a{text-decoration:none;font-weight:600;}
+.jumpnav a:hover{text-decoration:underline;}
+@media (max-width:480px){.jumpnav ol{columns:1;}}
+
+@media print{
+  h2:has(+ .pick){display:none!important;}
+  header, footer, .video-wrap, .video-caption, .related, .disclosure, .print-btn, .pin-btn, .btn-row, .pick, .callout, .jumpnav{display:none!important;}
+  body{background:#fff;}
+  article{padding:0;}
+  .hero-img{max-height:200px;}
+}
+
+.search-btn{background:none;border:none;cursor:pointer;color:var(--ink);padding:6px;display:flex;align-items:center;flex:none;}
+.search-btn:hover{color:var(--teal-dark);}
+.search-overlay{position:fixed;inset:0;background:rgba(42,36,30,0.55);z-index:999;display:flex;align-items:flex-start;justify-content:center;padding:10vh 20px 20px;}
+.search-overlay[hidden]{display:none;}
+.search-box{background:var(--card);border-radius:var(--radius);max-width:560px;width:100%;padding:18px;box-shadow:0 10px 40px rgba(0,0,0,0.25);max-height:70vh;display:flex;flex-direction:column;}
+.search-row{display:flex;gap:8px;align-items:center;}
+.search-row input{flex:1;padding:12px 14px;border:1px solid var(--line);border-radius:var(--radius);font-size:16px;font-family:'Work Sans',sans-serif;background:var(--wool);color:var(--ink);box-sizing:border-box;}
+.search-row input:focus{outline:2px solid var(--teal);border-color:var(--teal);}
+.search-close{background:none;border:none;font-size:24px;cursor:pointer;color:var(--ink-soft);flex:none;padding:2px 8px;line-height:1;}
+.search-results{margin-top:14px;overflow-y:auto;}
+.search-result{display:block;padding:10px 8px;text-decoration:none;color:var(--ink);border-radius:var(--radius);}
+.search-result:hover{background:var(--wool);}
+.search-result .r-cat{font-family:'Space Mono',monospace;font-size:10.5px;text-transform:uppercase;letter-spacing:0.06em;color:var(--berry);display:block;margin-bottom:2px;}
+.search-result .r-title{font-family:'Fraunces',serif;font-weight:600;font-size:15px;}
+.search-empty{color:var(--ink-soft);font-size:14px;padding:10px 8px;}
+
+.calc{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:22px;margin:28px 0}
+.calc label{display:block;font-size:14px;font-weight:600;margin:14px 0 6px}
+.calc select,.calc input{width:100%;padding:11px 12px;border:1px solid var(--line);border-radius:var(--radius);font-size:16px;font-family:'Work Sans',sans-serif;background:#fff;color:var(--ink)}
+.calc .row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+@media(max-width:560px){.calc .row{grid-template-columns:1fr}}
+.calc button{margin-top:18px;padding:12px 20px;border:none;border-radius:var(--radius);background:var(--teal-dark);color:var(--card);font-size:15px;font-weight:600;cursor:pointer;font-family:'Work Sans',sans-serif}
+.calc .result{margin-top:18px;background:var(--wool);border:1px solid var(--line);border-radius:var(--radius);padding:16px 18px;font-size:16px;line-height:1.65}
+.calc .result strong{color:var(--berry)}
+</style>
+<script src="/cookie-consent.js?v=3"></script>
+<script src="https://d3u598arehftfk.cloudfront.net/prebid_hb_40410_45173.js" async></script>
+</head>
+<body>
+<div id='HB_Footer_Close_hbagency_space_352067'>
+ <div id='HB_CLOSE_hbagency_space_352067'></div>
+ <div id='HB_OUTER_hbagency_space_352067'>
+<div id='hbagency_space_352067'></div>
+ </div></div>
+<div id='hbagency_space_352068'></div>
+
+<header>
+  <div class="wrap">
+    <a class="logo" href="/">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M8 3c-2.5 0-4.5 2-4.5 4.5S5.5 12 8 12h4c2.8 0 5 2.2 5 5s-2.2 5-5 5-5-2.2-5-5"/><circle cx="17.2" cy="4.8" r="1.6"/></svg>
+      CrochetGuides
+    </a>
+    <div style="display:flex;align-items:center;gap:14px;">
+      <a class="back" href="/">&larr; All guides</a>
+      <a class="back" href="/about" style="font-size:14px;font-weight:600;text-decoration:none;">About</a>
+      <a class="back" href="/contact" style="font-size:14px;font-weight:600;text-decoration:none;">Contact</a>
+      <button class="search-btn" id="searchBtn" aria-label="Search guides" type="button"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg></button>
+    </div>
+  </div>
+</header>
+
+<div class="search-overlay" id="searchOverlay" hidden>
+  <div class="search-box">
+    <div class="search-row">
+      <input type="text" id="searchInput" placeholder="Search guides..." autocomplete="off">
+      <button class="search-close" id="searchClose" aria-label="Close search" type="button">&times;</button>
+    </div>
+    <div class="search-results" id="searchResults"></div>
+  </div>
+</div>
+
+
+
+<article>
+  <div class="wrap">
+    <p class="breadcrumb"><a href="/">Home</a><span class="sep">/</span><a href="/#guides">Guides</a><span class="sep">/</span>Free tools<span class="sep">/</span>Crochet Yarn Calculator: How Much Yarn Do You Need?</p>
+    <span class="eyebrow">Free tool</span>
+    <h1>Crochet Yarn Calculator: How Much Yarn Do You Need?</h1>
+    <p class="dek">Estimate yards, metres and balls for your next project before you buy, so dye lots and shortages never catch you out.</p>
+    <p class="meta">Free tool &middot; Updated 2026 &middot; Works in your browser, nothing is uploaded</p>
+
+<p>Running out of yarn two rows from the end of a blanket is one of the most avoidable crochet heartbreaks. Dye lots change, the shop sells out, and the replacement ball is always a slightly different shade. This calculator estimates how much yarn a project needs before you buy, using typical yardage ranges for common projects, adjusted for your yarn weight, plus a safety margin you control.</p>
+<div class="calc" id="yarnCalc">
+<label for="ycProject">Project type</label>
+<select id="ycProject">
+<option value="hat">Hat (adult)</option><option value="scarf">Scarf</option>
+<option value="babyBlanket">Baby blanket</option><option value="throw" selected>Throw blanket</option>
+<option value="sweater">Sweater (adult, medium)</option><option value="shawl">Shawl</option>
+<option value="amigurumi">Amigurumi toy (about 20 cm)</option><option value="bag">Tote bag</option>
+</select>
+<label for="ycSize">Size</label>
+<select id="ycSize"><option value="0.8">Small (about 20% less)</option><option value="1" selected>Standard</option><option value="1.25">Large (about 25% more)</option></select>
+<label for="ycWeight">Yarn weight</label>
+<select id="ycWeight">
+<option value="1.9">0 Lace</option><option value="1.55">1 Fingering / sock</option>
+<option value="1.3">2 Sport</option><option value="1.12">3 DK / light worsted</option>
+<option value="1" selected>4 Worsted / aran</option><option value="0.82">5 Bulky / chunky</option>
+<option value="0.62">6 Super bulky</option>
+</select>
+<div class="row"><div><label for="ycBall">Yards per ball (from the label)</label><input id="ycBall" type="number" value="200" min="1"></div>
+<div><label for="ycExtra">Safety margin (%)</label><input id="ycExtra" type="number" value="10" min="0" max="50"></div></div>
+<button type="button" id="ycBtn">Calculate yarn needed</button>
+<div class="result" id="ycResult" aria-live="polite">Choose your project and press calculate.</div>
+</div>
+<script>
+var YC_BASE={hat:200,scarf:400,babyBlanket:900,throw:1500,sweater:1400,shawl:700,amigurumi:150,bag:450};
+function yarnEstimate(project,sizeFactor,weightFactor,ballYards,extraPct){
+  var base=YC_BASE[project]; if(!base||ballYards<=0) return null;
+  var yards=base*sizeFactor*weightFactor*(1+extraPct/100);
+  return {yards:Math.round(yards),meters:Math.round(yards*0.9144),balls:Math.ceil(yards/ballYards)};
+}
+document.getElementById('ycBtn').addEventListener('click',function(){
+  var r=yarnEstimate(document.getElementById('ycProject').value,parseFloat(document.getElementById('ycSize').value),parseFloat(document.getElementById('ycWeight').value),parseFloat(document.getElementById('ycBall').value),parseFloat(document.getElementById('ycExtra').value)||0);
+  document.getElementById('ycResult').innerHTML=r?('You need about <strong>'+r.yards.toLocaleString()+' yards</strong> ('+r.meters.toLocaleString()+' metres), which is <strong>'+r.balls+' ball(s)</strong> at the ball size you entered. Buy them all at once so the dye lot matches.'):'Please enter a valid yards-per-ball number from your yarn label.';
+});
+</script>
+<h2>How to use this yarn calculator</h2>
+<p>Pick the project closest to what you are making, choose a size, then select the yarn weight printed on your ball band. The yardage figures behind the calculator are typical amounts for worsted-weight yarn worked at an average gauge in a plain stitch. Thinner yarn needs more yards to cover the same area, and thicker yarn needs fewer, which is why the weight setting adjusts the total up or down. Finally, enter the yards per ball from your label and the calculator tells you how many balls to buy.</p>
+<p>The safety margin matters more than most beginners expect. Ten percent covers swatching, a slightly looser tension than average, seams, and a border you decide to add at the end. For colourwork, cables, or a stitch pattern with lots of texture, raise the margin to fifteen or twenty percent, because textured stitches use noticeably more yarn than flat single or double crochet covering the same area.</p>
+<h2>Worked examples</h2>
+<p>A standard throw blanket in worsted yarn with a ten percent margin comes to about 1,650 yards. If your chosen yarn has 200 yards per ball, that is nine balls, and buying nine at once protects you from a dye-lot change halfway through. The same throw in bulky yarn needs fewer yards, roughly 1,350 with the margin, because each stitch is bigger and covers more area, although bulky balls usually contain fewer yards each, so the ball count may not drop as much as you expect.</p>
+<p>An adult hat is the opposite end of the scale: about 220 yards of worsted with the margin, so a single generous ball or two small ones. A baby blanket sits in between at roughly 990 yards of worsted. These are planning numbers, not guarantees, and a pattern you are following always wins over a general estimate, because the designer measured their actual sample.</p>
+<h2>Common mistakes that throw the estimate off</h2>
+<ul>
+<li><strong>Confusing grams with yards.</strong> Two 100-gram balls can contain very different yardage. Always plan in yards or metres, never weight alone.</li>
+<li><strong>Ignoring stitch pattern.</strong> Cables, bobbles, and post stitches can use twenty to thirty percent more yarn than plain fabric.</li>
+<li><strong>Forgetting the border and seams.</strong> A wide border on a blanket is a project in itself and can take a full extra ball.</li>
+<li><strong>Buying later from a new dye lot.</strong> Even the same colour name shifts between lots. One extra ball bought now is cheaper than reworking a visible stripe.</li>
+<li><strong>Skipping the swatch.</strong> If your tension is much looser than average, your fabric covers more area per stitch and uses more yarn. Our <a href="/guides/what-is-gauge-crochet">gauge guide</a> shows how to check.</li>
+</ul>
+<h2>Substituting a different yarn</h2>
+<p>When a pattern names a yarn you cannot buy, match the weight category first, then compare yards per ball. Divide the pattern's total yardage by your substitute's yards per ball and round up. Fibre matters too: cotton is heavier and less elastic than acrylic or wool, so a cotton version of a garment can feel very different even at the same yardage. Our <a href="/guides/yarn-substitution-guide">yarn substitution guide</a> and the <a href="/guides/yarn-weight-explained">yarn weight guide</a> explain the trade-offs in detail, and <a href="/guides/how-much-yarn-do-i-need">how much yarn do I need</a> lists typical amounts project by project.</p>
+<h2>Frequently asked questions</h2>
+<div class="faq">
+<h3>How accurate is this calculator?</h3>
+<p>It gives a planning estimate based on typical projects at average gauge. Expect to land within about ten to fifteen percent for plain-stitch projects. A specific pattern's stated yardage is always more accurate for that design.</p>
+<h3>Why does thinner yarn need more yards?</h3>
+<p>Thinner yarn makes smaller stitches, so you need more of them, and more length of yarn, to cover the same area. That is why a fingering-weight sweater can need well over 2,000 yards while a bulky one may need under 1,000.</p>
+<h3>Should I buy an extra ball?</h3>
+<p>For blankets and garments, yes. Leftover yarn becomes a matching hat or a repair reserve, while running short risks a visible dye-lot line. Most shops accept returns of unopened balls, so the risk is low.</p>
+<h3>What if my yarn label only shows metres?</h3>
+<p>Multiply metres by 1.094 to get yards, or use the metre figure the calculator shows and divide it by the metres per ball on your label, rounding up.</p>
+</div>
+
+    <div class="related">
+      <h2>Related guides</h2>
+      <ul><li><a href="/guides/how-much-yarn-do-i-need">How much yarn do I need? &rarr;</a></li><li><a href="/guides/yarn-weight-explained">Yarn weight, explained &rarr;</a></li><li><a href="/guides/yarn-substitution-guide">Yarn substitution guide &rarr;</a></li><li><a href="/guides/gauge-calculator">Gauge calculator &rarr;</a></li><li><a href="/guides/hook-size-converter">Hook size converter &rarr;</a></li></ul>
+    </div>
+    <div class="author-bio" style="display:flex;gap:16px;align-items:flex-start;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:20px;margin:32px 0 0;">
+      <div>
+        <p style="margin:0 0 4px;font-weight:600;font-family:'Fraunces',serif;font-size:15.5px;">Written by the CrochetGuides editorial team</p>
+        <p style="margin:0;font-size:14px;color:var(--ink-soft);line-height:1.6;">Guides are drafted with AI assistance and checked by an editor for stitch counts, terminology and consistency before publication. First-person examples are illustrative of typical situations, not reports of product testing. If something is wrong, tell us and we will correct it &mdash; see our <a href="/editorial-policy">editorial policy</a>.</p>
+      </div>
+    </div>
+  </div>
+<div class="hb-ad-inpage"><div class="hb-ad-inner"><div class="hbagency_cls hbagency_space_352070"></div></div></div>
+</article>
+<footer>
+  <div class="wrap">
+    <nav style="display:flex;flex-wrap:wrap;gap:14px;margin-bottom:12px;">
+      <a href="/#guides">Guides</a>
+      <a href="/#categories">Categories</a>
+      <a href="/pdf-library">PDF Library</a>
+      <a href="/about">About</a>
+      <a href="/contact">Contact</a>
+      <a href="/editorial-policy">Editorial policy</a>
+      <a href="/privacy-policy">Privacy</a>
+      <a href="/terms">Terms</a>
+      <button type="button" onclick="window.cgOpenConsent&&window.cgOpenConsent()" style="background:none;border:none;padding:0;font:inherit;color:inherit;text-decoration:underline;cursor:pointer;">Cookie settings</button>
+    </nav>
+    <p class="fine">
+      CrochetGuides is a participant in the Amazon Services LLC Associates Program, an affiliate advertising program designed to provide a means for sites to earn advertising fees by advertising and linking to Amazon.com. As an Amazon Associate we earn from qualifying purchases.
+    </p>
+    <p class="fine" style="margin-top:10px;">&copy; 2026 CrochetGuides. Guides are drafted with AI assistance and reviewed by our editorial team. <a href="/editorial-policy">How we make them</a>.</p>
+  </div>
+</footer>
+<script>
+(function(){
+  var btn = document.getElementById('searchBtn');
+  var overlay = document.getElementById('searchOverlay');
+  var input = document.getElementById('searchInput');
+  var closeBtn = document.getElementById('searchClose');
+  var results = document.getElementById('searchResults');
+  var index = null;
+
+  function esc(s){ return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;'); }
+
+  function loadIndex(cb){
+    if(index){ cb(); return; }
+    fetch('/search-index.json').then(function(r){return r.json();}).then(function(data){
+      index = data; cb();
+    }).catch(function(){ index = []; cb(); });
+  }
+
+  function render(query){
+    var q = query.trim().toLowerCase();
+    if(!q){ results.innerHTML = ''; return; }
+    var matches = index.filter(function(item){
+      return item.title.toLowerCase().indexOf(q) > -1 ||
+             item.desc.toLowerCase().indexOf(q) > -1 ||
+             item.category.toLowerCase().indexOf(q) > -1;
+    }).sort(function(a,b){
+      var at = a.title.toLowerCase().indexOf(q) > -1 ? 0 : 1;
+      var bt = b.title.toLowerCase().indexOf(q) > -1 ? 0 : 1;
+      return at - bt;
+    }).slice(0, 8);
+    if(matches.length === 0){
+      results.innerHTML = '<div class="search-empty">No guides found. Try a different word.</div>';
+      return;
+    }
+    results.innerHTML = matches.map(function(m){
+      return '<a class="search-result" href="'+m.url+'"><span class="r-cat">'+esc(m.category)+'</span><span class="r-title">'+esc(m.title)+'</span></a>';
+    }).join('');
+  }
+
+  function openSearch(){
+    overlay.hidden = false;
+    loadIndex(function(){
+      input.value = '';
+      results.innerHTML = '';
+      setTimeout(function(){ input.focus(); }, 30);
+    });
+    document.addEventListener('keydown', onKey);
+  }
+  function closeSearch(){
+    overlay.hidden = true;
+    document.removeEventListener('keydown', onKey);
+  }
+  function onKey(e){
+    if(e.key === 'Escape') closeSearch();
+  }
+
+  if(btn) btn.addEventListener('click', openSearch);
+  if(closeBtn) closeBtn.addEventListener('click', closeSearch);
+  if(overlay) overlay.addEventListener('click', function(e){ if(e.target === overlay) closeSearch(); });
+  if(input) input.addEventListener('input', function(){ render(input.value); });
+})();
+</script>
+<div id='HB_Footer_Close_hbagency_space_352066'>
+ <div id='HB_CLOSE_hbagency_space_352066'></div>
+ <div id='HB_OUTER_hbagency_space_352066'>
+<div id='hbagency_space_352066'></div>
+ </div></div>
+</body>
+</html>
