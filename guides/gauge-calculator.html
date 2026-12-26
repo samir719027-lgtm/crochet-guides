@@ -74,6 +74,30 @@
         "@type": "Answer",
         "text": "Yes, as long as swatch and target measurements all use the same unit; the stitch and row counts are identical."
       }
+    },
+    {
+      "@type": "Question",
+      "name": "Why did my gauge change halfway through a project?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Tension drifts with fatigue, posture, and confidence, and a new ball of the same yarn can vary slightly. Measure the work itself every few rows against your target width and adjust hook size if it has crept."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I unravel and reuse my swatch yarn?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes, if the yarn is not felted or damaged by blocking pins. Many crocheters keep the swatch as a record instead, labelled with yarn, hook, and blocked gauge for future projects."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What if a pattern gives no gauge?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Measure the finished size the pattern promises, swatch in the pattern stitch, and use this calculator to derive counts for that size. For garments, treat a missing gauge as a warning sign about the pattern's testing."
+      }
     }
   ]
 }
@@ -263,6 +287,27 @@ document.getElementById('gcBtn').addEventListener('click',function(){
 <li><strong>Counting turning chains as stitches</strong> when the pattern does not, or the reverse. Match the pattern's convention.</li>
 <li><strong>Assuming gauge does not matter.</strong> For amigurumi and blankets it changes size; for garments it changes fit. See <a href="/guides/what-is-gauge-crochet">what is gauge in crochet</a> for the basics and <a href="/guides/gauge-swatch-in-the-round-vs-flat">swatching in the round versus flat</a> if your project is worked in rounds.</li>
 </ul>
+<h2>How much gauge tolerance each project allows</h2>
+<p>Not every project punishes a gauge miss equally, and knowing the tolerance tells you how much swatching effort is worth it. A scarf that comes out two centimetres narrower is still a scarf. A sweater two centimetres narrower across the bust may not close. Use the table to decide where to be strict and where to relax, then let the calculator handle the arithmetic either way.</p>
+<div class="table-scroll"><table>
+<tr><th>Project</th><th>Gauge tolerance</th><th>What a miss does</th></tr>
+<tr><td>Scarf, shawl, dishcloth</td><td>Relaxed</td><td>Finished size drifts; drape changes</td></tr>
+<tr><td>Blanket</td><td>Moderate</td><td>Width and yardage drift together</td></tr>
+<tr><td>Tote or market bag</td><td>Moderate, err tight</td><td>Loose gauge stretches under load</td></tr>
+<tr><td>Amigurumi</td><td>Tight stitches matter most</td><td>Stuffing shows through loose fabric</td></tr>
+<tr><td>Hat</td><td>Strict on circumference</td><td>Half a stitch per inch changes fit</td></tr>
+<tr><td>Sweater or cardigan</td><td>Strict both directions</td><td>Whole sizes appear or vanish</td></tr>
+</table></div>
+<p>Hats deserve their strict rating. A head circumference of 56 centimetres needs a finished hat a little smaller, around 51 to 53 centimetres, so the fabric stretches to grip. At 2 stitches per centimetre that is 102 to 106 stitches; drifting to 1.8 stitches per centimetre with the same count gives a 58-centimetre hat that slides over the eyes. Our <a href="/guides/crochet-hat-sizing-crown-maths">hat sizing and crown maths guide</a> works through the increase rounds once the circumference count is settled.</p>
+<h2>A garment example, stitch by stitch</h2>
+<p>Suppose a sweater pattern states 18 stitches over 10 centimetres, which is 1.8 stitches per centimetre, and its medium size works 180 stitches across the body for a 100-centimetre circumference. Your blocked swatch gives 20 stitches over 10 centimetres, or 2 stitches per centimetre. To keep the same 100-centimetre body you need 200 stitches, twenty more than the pattern says. Entering a 10-centimetre swatch with 20 stitches and a 100-centimetre target width into the calculator returns exactly that 200. The same proportion applies to sleeves and yoke increases, which is why resizing a fitted garment means scaling every shaping number, not just the starting chain.</p>
+<p>Pattern repeats complicate the rounding. If the stitch pattern repeats over six stitches plus two, valid counts are 194, 200, 206, and so on. A calculated target of 197 stitches must move to 194 or 200. At 2 stitches per centimetre that choice changes the width by 1.5 centimetres either way, so pick based on fit: negative ease for a close sweater, positive ease for a cardigan worn over layers. Writing the chosen count and the resulting width on the pattern saves re-deriving it at every shaping row.</p>
+<h2>Blocking, rounds, and colourwork shift gauge</h2>
+<p>Gauge measured before washing is a promise the yarn may not keep. Cotton and linen relax and grow, sometimes five to ten percent in length, so a 40-centimetre panel can block to 44 centimetres. Wool does the opposite trick: it blooms, filling gaps and making the fabric look denser while the measurements barely move. Always measure the swatch after the same wash and block the finished piece will get, as our <a href="/guides/how-to-block-crochet">blocking guide</a> describes, and enter the blocked numbers above.</p>
+<p>Working in the round changes tension for many crocheters, because every stitch faces the same way and there are no turning rows. A flat swatch can read half a stitch per 10 centimetres differently from in-the-round fabric in the same yarn. Colourwork pulls in the opposite direction: carried strands and frequent colour changes tighten the fabric, which is why <a href="/guides/colourwork-blanket-gauge-and-sizing">colourwork gauge and sizing</a> needs its own swatch in pattern. Amigurumi sits at the extreme, worked deliberately tight with a smaller hook; <a href="/guides/amigurumi-gauge-and-sizing-on-a-budget">amigurumi gauge and sizing</a> shows how that choice scales a finished toy.</p>
+<h2>When to change hook, yarn, or the pattern</h2>
+<p>If your swatch has too many stitches, your fabric is tighter than the pattern's, so go up a hook size. Too few stitches means go down. Half-millimetre steps usually move gauge by about one stitch over 10 centimetres in worsted yarn, so two steps is a large correction. If three hook sizes all miss, the yarn itself is probably a different thickness from the designer's, whatever the label category claims, and substituting yarn will get you closer than forcing your hands. The <a href="/guides/choosing-hook-size-pattern-gauge-mismatch">gauge mismatch guide</a> sequences these decisions.</p>
+<p>Sometimes the right answer is to keep your gauge and rewrite the counts, especially for blankets and simple rectangles where only width and length matter. That is what this calculator is for. Keep a notebook record of yarn, hook, stitch, and blocked gauge for every project; after a few entries you will predict your gauge in a new yarn before swatching, and the swatch becomes a confirmation instead of a surprise.</p>
 <h2>Frequently asked questions</h2>
 <div class="faq">
 <h3>How big should a gauge swatch be?</h3>
@@ -273,6 +318,12 @@ document.getElementById('gcBtn').addEventListener('click',function(){
 <p>Go up a hook size for fewer stitches per inch, down a size for more. Half-millimetre steps are enough for most yarns. Changing yarn weight changes gauge more dramatically and also changes the fabric's drape.</p>
 <h3>Can I use centimetres instead of inches?</h3>
 <p>Yes, as long as every measurement uses the same unit. Enter swatch and target sizes in centimetres and the stitch and row counts come out the same.</p>
+<h3>Why did my gauge change halfway through a project?</h3>
+<p>Tension drifts with fatigue, posture, and growing confidence, and a new ball of the same yarn can vary slightly. Measure the work itself every few rows against your target width. If it has crept narrower or wider, a half-millimetre hook change usually brings it back.</p>
+<h3>Can I unravel and reuse my swatch yarn?</h3>
+<p>Yes, if blocking has not felted or damaged it. Many crocheters keep the swatch instead, labelled with the yarn, hook, stitch, and blocked gauge. That labelled square becomes a reference library that makes the next project faster to plan.</p>
+<h3>What if a pattern gives no gauge?</h3>
+<p>Take the finished size the pattern promises, swatch in the pattern stitch, and use this calculator to derive stitch and row counts for that size. For a fitted garment, a missing gauge is a warning sign about how thoroughly the pattern was tested.</p>
 </div>
 
     <div class="related">
