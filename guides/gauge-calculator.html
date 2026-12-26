@@ -17,7 +17,8 @@
 <meta property="og:title" content="Crochet Gauge Calculator: Stitches and Rows for Any Size">
 <meta property="og:description" content="Free crochet gauge calculator: turn your swatch measurements into exact stitch and row counts for blankets, garments and resizing patterns.">
 <meta property="og:url" content="https://crochetguide.uk/guides/gauge-calculator">
-<meta name="twitter:card" content="summary">
+<meta property="og:image" content="https://crochetguide.uk/guides/images/gauge-calculator.jpg">
+<meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -133,6 +134,7 @@ p{margin:0 0 16px;}
 ul,ol{margin:0 0 16px;padding-left:22px;}
 li{margin-bottom:8px;}
 .hero-img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:var(--radius);margin:24px 0;}
+.mid-img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:var(--radius);margin:24px 0;}
 .callout{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:18px 20px;margin:24px 0;font-size:15.5px;}
 .callout strong{color:var(--berry);}
 table{width:100%;border-collapse:collapse;margin:20px 0;font-size:14.5px;}
@@ -246,6 +248,7 @@ footer .wrap{max-width:1100px;}
     <h1>Crochet Gauge Calculator: Stitches and Rows for Any Size</h1>
     <p class="dek">Turn a simple swatch into exact stitch and row counts for the size you actually want to make.</p>
     <p class="meta">Free tool &middot; Updated 2026 &middot; Works in your browser, nothing is uploaded</p>
+<img class="hero-img" width="1200" height="630" fetchpriority="high" src="https://crochetguide.uk/guides/images/gauge-calculator.jpg" alt="Cream crochet gauge swatch with a wooden ruler laid across the stitches to count stitches and rows" decoding="async">
 
 <p>Gauge is the number of stitches and rows you produce in a measured square, and it decides whether your finished piece matches the size you planned. A sweater that is two stitches per inch off can come out a whole size too big or too small. This calculator turns your swatch measurements into stitch and row counts for any target size, and shows what happens to a pattern's width when your gauge differs from the designer's.</p>
 <div class="calc" id="gaugeCalc">
@@ -287,6 +290,7 @@ document.getElementById('gcBtn').addEventListener('click',function(){
 <li><strong>Counting turning chains as stitches</strong> when the pattern does not, or the reverse. Match the pattern's convention.</li>
 <li><strong>Assuming gauge does not matter.</strong> For amigurumi and blankets it changes size; for garments it changes fit. See <a href="/guides/what-is-gauge-crochet">what is gauge in crochet</a> for the basics and <a href="/guides/gauge-swatch-in-the-round-vs-flat">swatching in the round versus flat</a> if your project is worked in rounds.</li>
 </ul>
+<img width="1200" height="630" class="mid-img" src="https://crochetguide.uk/guides/images/gauge-calculator-swatch-types.jpg" alt="Three crochet swatches in bobble, cable and openwork stitches pinned to a board, showing how stitch pattern changes gauge" loading="lazy" decoding="async">
 <h2>How much gauge tolerance each project allows</h2>
 <p>Not every project punishes a gauge miss equally, and knowing the tolerance tells you how much swatching effort is worth it. A scarf that comes out two centimetres narrower is still a scarf. A sweater two centimetres narrower across the bust may not close. Use the table to decide where to be strict and where to relax, then let the calculator handle the arithmetic either way.</p>
 <div class="table-scroll"><table>
@@ -302,6 +306,7 @@ document.getElementById('gcBtn').addEventListener('click',function(){
 <h2>A garment example, stitch by stitch</h2>
 <p>Suppose a sweater pattern states 18 stitches over 10 centimetres, which is 1.8 stitches per centimetre, and its medium size works 180 stitches across the body for a 100-centimetre circumference. Your blocked swatch gives 20 stitches over 10 centimetres, or 2 stitches per centimetre. To keep the same 100-centimetre body you need 200 stitches, twenty more than the pattern says. Entering a 10-centimetre swatch with 20 stitches and a 100-centimetre target width into the calculator returns exactly that 200. The same proportion applies to sleeves and yoke increases, which is why resizing a fitted garment means scaling every shaping number, not just the starting chain.</p>
 <p>Pattern repeats complicate the rounding. If the stitch pattern repeats over six stitches plus two, valid counts are 194, 200, 206, and so on. A calculated target of 197 stitches must move to 194 or 200. At 2 stitches per centimetre that choice changes the width by 1.5 centimetres either way, so pick based on fit: negative ease for a close sweater, positive ease for a cardigan worn over layers. Writing the chosen count and the resulting width on the pattern saves re-deriving it at every shaping row.</p>
+<img width="1200" height="630" class="mid-img" src="https://crochetguide.uk/guides/images/gauge-calculator-tape-measure.jpg" alt="Terracotta crochet swatch measured with a soft tape measure beside a ball of yarn" loading="lazy" decoding="async">
 <h2>Blocking, rounds, and colourwork shift gauge</h2>
 <p>Gauge measured before washing is a promise the yarn may not keep. Cotton and linen relax and grow, sometimes five to ten percent in length, so a 40-centimetre panel can block to 44 centimetres. Wool does the opposite trick: it blooms, filling gaps and making the fabric look denser while the measurements barely move. Always measure the swatch after the same wash and block the finished piece will get, as our <a href="/guides/how-to-block-crochet">blocking guide</a> describes, and enter the blocked numbers above.</p>
 <p>Working in the round changes tension for many crocheters, because every stitch faces the same way and there are no turning rows. A flat swatch can read half a stitch per 10 centimetres differently from in-the-round fabric in the same yarn. Colourwork pulls in the opposite direction: carried strands and frequent colour changes tighten the fabric, which is why <a href="/guides/colourwork-blanket-gauge-and-sizing">colourwork gauge and sizing</a> needs its own swatch in pattern. Amigurumi sits at the extreme, worked deliberately tight with a smaller hook; <a href="/guides/amigurumi-gauge-and-sizing-on-a-budget">amigurumi gauge and sizing</a> shows how that choice scales a finished toy.</p>
@@ -333,7 +338,7 @@ document.getElementById('gcBtn').addEventListener('click',function(){
     <div class="author-bio" style="display:flex;gap:16px;align-items:flex-start;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:20px;margin:32px 0 0;">
       <div>
         <p style="margin:0 0 4px;font-weight:600;font-family:'Fraunces',serif;font-size:15.5px;">Written by the CrochetGuides editorial team</p>
-        <p style="margin:0;font-size:14px;color:var(--ink-soft);line-height:1.6;">Guides are drafted with AI assistance and checked by an editor for stitch counts, terminology and consistency before publication. First-person examples are illustrative of typical situations, not reports of product testing. If something is wrong, tell us and we will correct it &mdash; see our <a href="/editorial-policy">editorial policy</a>.</p>
+        <p style="margin:0;font-size:14px;color:var(--ink-soft);line-height:1.6;">Guides and their images are produced with AI assistance and checked by an editor for stitch counts, terminology and consistency before publication. First-person examples are illustrative of typical situations, not reports of product testing. If something is wrong, tell us and we will correct it &mdash; see our <a href="/editorial-policy">editorial policy</a>.</p>
       </div>
     </div>
   </div>
